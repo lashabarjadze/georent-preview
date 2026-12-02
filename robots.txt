@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://lashabarjadze.github.io/georent-preview
+Sitemap: https://lashabarjadze.github.io/georent-preview/sitemap.xml
